@@ -9043,7 +9043,7 @@ internalMixin(Vue);
 /***/ }),
 /* 5 */
 /*!************************************************!*\
-  !*** D:/前端学习/12.微信小程序/uni-app/综合案例/pages.json ***!
+  !*** D:/前端学习/12.微信小程序/uni-app/anli/pages.json ***!
   \************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
