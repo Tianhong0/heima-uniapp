@@ -3,5 +3,18 @@
   "projectname": "综合案例",
   "setting": {
     "compileHotReLoad": true
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "",
+          "pathName": "subpkg/goods_detail/goods_detail",
+          "query": "goods_id=396",
+          "launchMode": "default",
+          "scene": null
+        }
+      ]
+    }
   }
 }
