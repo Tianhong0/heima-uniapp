@@ -1,6 +1,6 @@
 (global["webpackJsonp"] = global["webpackJsonp"] || []).push([["pages/home/home"],{
 
-/***/ 13:
+/***/ 17:
 /*!****************************************************************************!*\
   !*** D:/前端学习/12.微信小程序/uni-app/anli/main.js?{"page":"pages%2Fhome%2Fhome"} ***!
   \****************************************************************************/
@@ -12,13 +12,13 @@
 
 
 var _vue = _interopRequireDefault(__webpack_require__(/*! vue */ 4));
-var _home = _interopRequireDefault(__webpack_require__(/*! ./pages/home/home.vue */ 14));function _interopRequireDefault(obj) {return obj && obj.__esModule ? obj : { default: obj };} // @ts-ignore
+var _home = _interopRequireDefault(__webpack_require__(/*! ./pages/home/home.vue */ 18));function _interopRequireDefault(obj) {return obj && obj.__esModule ? obj : { default: obj };} // @ts-ignore
 wx.__webpack_require_UNI_MP_PLUGIN__ = __webpack_require__;createPage(_home.default);
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 1)["createPage"]))
 
 /***/ }),
 
-/***/ 14:
+/***/ 18:
 /*!*********************************************************!*\
   !*** D:/前端学习/12.微信小程序/uni-app/anli/pages/home/home.vue ***!
   \*********************************************************/
@@ -29,5 +29,5 @@ throw new Error("Module build failed (from ./node_modules/@dcloudio/webpack-uni-
 
 /***/ })
 
-},[[13,"common/runtime","common/vendor"]]]);
+},[[17,"common/runtime","common/vendor"]]]);
 //# sourceMappingURL=../../../.sourcemap/mp-weixin/pages/home/home.js.map

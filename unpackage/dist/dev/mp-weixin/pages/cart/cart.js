@@ -1,6 +1,6 @@
 (global["webpackJsonp"] = global["webpackJsonp"] || []).push([["pages/cart/cart"],{
 
-/***/ 32:
+/***/ 37:
 /*!****************************************************************************!*\
   !*** D:/前端学习/12.微信小程序/uni-app/anli/main.js?{"page":"pages%2Fcart%2Fcart"} ***!
   \****************************************************************************/
@@ -12,13 +12,13 @@
 
 
 var _vue = _interopRequireDefault(__webpack_require__(/*! vue */ 4));
-var _cart = _interopRequireDefault(__webpack_require__(/*! ./pages/cart/cart.vue */ 33));function _interopRequireDefault(obj) {return obj && obj.__esModule ? obj : { default: obj };} // @ts-ignore
+var _cart = _interopRequireDefault(__webpack_require__(/*! ./pages/cart/cart.vue */ 38));function _interopRequireDefault(obj) {return obj && obj.__esModule ? obj : { default: obj };} // @ts-ignore
 wx.__webpack_require_UNI_MP_PLUGIN__ = __webpack_require__;createPage(_cart.default);
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 1)["createPage"]))
 
 /***/ }),
 
-/***/ 33:
+/***/ 38:
 /*!*********************************************************!*\
   !*** D:/前端学习/12.微信小程序/uni-app/anli/pages/cart/cart.vue ***!
   \*********************************************************/
@@ -29,5 +29,5 @@ throw new Error("Module build failed (from ./node_modules/@dcloudio/webpack-uni-
 
 /***/ })
 
-},[[32,"common/runtime","common/vendor"]]]);
+},[[37,"common/runtime","common/vendor"]]]);
 //# sourceMappingURL=../../../.sourcemap/mp-weixin/pages/cart/cart.js.map
